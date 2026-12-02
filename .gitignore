@@ -1,0 +1,40 @@
+# Installed dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI models
+.ollama/
+models/
+*.gguf
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+.campusai-*/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large recordings and archives
+*.mp4
+*.mov
+*.mkv
+*.zip
+
+# Generated coverage directory
+coverage/
+
+# Academic documents and private evidence
+*.docx
+*.pptx
+*.pdf
