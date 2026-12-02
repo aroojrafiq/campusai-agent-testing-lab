@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test --test-reporter=tap smoke.test.mjs tests/campus.test.mjs tests/campus-quality.test.mjs",
+    "start": "node dashboard-server.mjs",
+    "test:ai": "node --test --test-reporter=tap tests/ai-agent.test.mjs",
+    "coverage": "node --test --experimental-test-coverage --test-reporter=tap smoke.test.mjs tests/campus.test.mjs tests/campus-quality.test.mjs"
   },
   "keywords": [],
   "author": "",
